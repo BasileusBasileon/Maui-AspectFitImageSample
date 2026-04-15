@@ -41,10 +41,6 @@
     <ItemGroup>
         <!-- App Icon -->
         <MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\appiconfg.svg" Color="#512BD4"/>
-        <Resource Include="Resources\Raw\dotnet_bot.png">
-          <Resize>True</Resize>
-          <BaseSize>300,185</BaseSize>
-        </Resource>
 
         <!-- Splash Screen -->
         <MauiSplashScreen Include="Resources\Splash\splash.svg" Color="#512BD4" BaseSize="128,128"/>
@@ -61,12 +57,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)"/>
+        <PackageReference Include="Microsoft.Maui.Controls" Version="10.0.50"/>
         <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0"/>
-    </ItemGroup>
-
-    <ItemGroup>
-      <Folder Include="Images\" />
     </ItemGroup>
 
 </Project>
